@@ -1,0 +1,1 @@
+import{d as t,o as r,b as s,f as a,a as n,j as c}from"./index-BKOhnEpf.js";const i={class:"preview-notice",role:"note"},_=["href"],p=t({__name:"SortingPreviewNotice",props:{href:{}},setup(o){return(f,e)=>(r(),s("p",i,[e[0]||(e[0]=a(" 独立输入预览 · 编辑和结果仅保留在本次预览中。 ",-1)),n("a",{href:o.href},"打开已保存实验",8,_)]))}}),m=c(p,[["__scopeId","data-v-a101848a"]]);export{m as S};

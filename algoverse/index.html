@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7f3" />
+    <meta name="description" content="AlgoVerse 交互式算法工坊。编辑输入，在 52 个实验中观察算法事件、数据结构与状态变化。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AlgoVerse · 看见每一步" />
+    <meta property="og:description" content="可构造、可运行、可观察、可回溯的算法工坊。六大领域，52 个真实实验。" />
+    <meta property="og:url" content="https://sakura-dt.github.io/algoverse/" />
+    <meta property="og:image" content="https://sakura-dt.github.io/algoverse/preview.png" />
+    <meta property="og:image:alt" content="AlgoVerse 首页的真实 Dijkstra 执行视图" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>AlgoVerse · 看见每一步</title>
+    <script type="module" crossorigin src="./assets/index-BKOhnEpf.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DjVTH8UO.css">
+  </head>
+  <body>
+    <main id="startup-status" style="max-width: 40rem; margin: 3rem auto; padding: 0 1.25rem; font: 1rem/1.5 system-ui, sans-serif; color: #24433e">
+      <h1>AlgoVerse</h1>
+      <p id="startup-message" role="status">正在载入工坊。若页面未能打开，可以重新载入。</p>
+      <button id="startup-retry" type="button" style="font: inherit; padding: .4rem .8rem">重新载入</button>
+      <noscript><p>请启用 JavaScript 后重新载入。</p></noscript>
+    </main>
+    <script>
+      document.getElementById('startup-retry').addEventListener('click', () => location.reload())
+      window.addEventListener('error', event => {
+        if (!(event.target instanceof HTMLScriptElement) || event.target.type !== 'module') return
+        const status = document.getElementById('startup-message')
+        if (status) status.textContent = '工坊启动失败。可以重新载入当前页面。'
+      }, true)
+    </script>
+    <div id="app"></div>
+  </body>
+</html>
